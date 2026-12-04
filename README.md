@@ -1,2 +1,1 @@
-# roombooking
-uh room booking project
+UH Room booking project by Garek Gratzer
